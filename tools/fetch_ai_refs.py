@@ -4,16 +4,16 @@
 from __future__ import annotations
 
 import argparse
-import json
 import re
+import subprocess
 import urllib.request
 from pathlib import Path
-from typing import Any
 
 
 ROOT = Path(__file__).resolve().parents[1]
 REPOSITORY = "rh-hideout/pokeemerald-expansion"
 REFS_DIR = ROOT / "refs" / "pokeemerald-expansion"
+GIT_REMOTE = f"https://github.com/{REPOSITORY}.git"
 FILES = (
     "src/battle_ai_main.c",
     "src/battle_ai_util.c",
@@ -22,7 +22,6 @@ FILES = (
     "include/battle_ai_main.h",
     "docs/tutorials/ai_flags.md",
 )
-API_URL = f"https://api.github.com/repos/{REPOSITORY}/commits/master"
 LICENSING_NOTE = (
     "Reference files are local, read-only research material. Port behavior and "
     "ideas only; do not copy source lines or assets. No Nintendo-owned assets "
@@ -32,13 +31,10 @@ START_MARKER = "<!-- POKEEMERALD-EXPANSION-REFERENCE:START -->"
 END_MARKER = "<!-- POKEEMERALD-EXPANSION-REFERENCE:END -->"
 
 
-def fetch(url: str, accept: str = "application/vnd.github+json") -> bytes:
+def fetch(url: str) -> bytes:
     request = urllib.request.Request(
         url,
-        headers={
-            "Accept": accept,
-            "User-Agent": "Pokemon-Unnamed-reference-fetcher/1.0",
-        },
+        headers={"User-Agent": "Pokemon-Unnamed-reference-fetcher/1.0"},
     )
     with urllib.request.urlopen(request, timeout=60) as response:
         return response.read()
@@ -48,8 +44,16 @@ def resolve_commit(requested: str | None) -> str:
     if requested:
         commit = requested
     else:
-        payload: Any = json.loads(fetch(API_URL).decode("utf-8"))
-        commit = payload.get("sha") if isinstance(payload, dict) else None
+        try:
+            result = subprocess.run(
+                ["git", "ls-remote", GIT_REMOTE, "refs/heads/master"],
+                check=True,
+                capture_output=True,
+                text=True,
+            )
+        except subprocess.CalledProcessError as error:
+            raise ValueError(f"Could not resolve master commit: {error}") from error
+        commit = result.stdout.split(maxsplit=1)[0] if result.stdout.strip() else None
     if not isinstance(commit, str) or not re.fullmatch(r"[0-9a-fA-F]{40}", commit):
         raise ValueError("Commit must be a 40-character hexadecimal SHA")
     return commit.lower()
@@ -126,8 +130,7 @@ def main() -> int:
         sizes: dict[str, int] = {}
         for relative_path in FILES:
             content = fetch(
-                f"https://raw.githubusercontent.com/{REPOSITORY}/{commit}/{relative_path}",
-                accept="text/plain",
+                f"https://raw.githubusercontent.com/{REPOSITORY}/{commit}/{relative_path}"
             )
             content.decode("utf-8")
             if b"\0" in content:
@@ -137,7 +140,7 @@ def main() -> int:
             destination.write_bytes(content)
             sizes[relative_path] = len(content)
         update_docs(commit, sizes)
-    except (OSError, ValueError, json.JSONDecodeError) as error:
+    except (OSError, ValueError) as error:
         print(f"AI reference download failed: {error}")
         return 1
 
