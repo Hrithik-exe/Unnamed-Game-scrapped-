@@ -4,3 +4,4 @@ export_presets.cfg
 __pycache__/
 .venv/
 *.pyc
+refs/
