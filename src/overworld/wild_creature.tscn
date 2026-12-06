@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[node name="WildCreature" type="Node2D"]
+
+[node name="Body" type="Polygon2D" parent="."]
+color = Color(0.91, 0.49, 0.22, 1)
+polygon = PackedVector2Array(-10, 4, -8, -5, 0, -9, 8, -5, 10, 4, 0, 10)

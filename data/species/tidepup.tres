@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="SpeciesData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/resources/species_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+species_name = "Tidepup"
+primary_type = "Water"
+base_stats = {
+"hp": 44,
+"attack": 48,
+"defense": 65,
+"special_attack": 50,
+"special_defense": 64,
+"speed": 43
+}

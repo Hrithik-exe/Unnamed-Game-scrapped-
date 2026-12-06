@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="SpeciesData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/resources/species_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+species_name = "Fernling"
+primary_type = "Grass"
+base_stats = {
+"hp": 45,
+"attack": 49,
+"defense": 49,
+"special_attack": 65,
+"special_defense": 65,
+"speed": 45
+}
