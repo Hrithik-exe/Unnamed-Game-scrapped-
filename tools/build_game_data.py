@@ -15,8 +15,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data"
 POKEDEX_URL = "https://play.pokemonshowdown.com/data/pokedex.json"
 MOVES_URL = "https://play.pokemonshowdown.com/data/moves.json"
-ABILITIES_URL = "https://play.pokemonshowdown.com/data/abilities.json"
-ITEMS_URL = "https://play.pokemonshowdown.com/data/items.json"
+ABILITIES_URL = "https://play.pokemonshowdown.com/data/abilities.js"
+ITEMS_URL = "https://play.pokemonshowdown.com/data/items.js"
 LEARNSETS_URL = "https://play.pokemonshowdown.com/data/learnsets.json"
 TYPE_CHART_URL = "https://play.pokemonshowdown.com/data/typechart.js"
 TYPE_CHART_FALLBACK_URL = (
@@ -104,6 +104,30 @@ def fetch_json(url: str) -> dict[str, Any]:
     return value
 
 
+def parse_js_export(source: str, export_name: str, url: str) -> dict[str, Any]:
+    source = re.sub(
+        rf"^\s*exports\.{re.escape(export_name)}\s*=\s*",
+        "",
+        source,
+        count=1,
+    ).strip()
+    source = re.sub(r";\s*$", "", source)
+    source = re.sub(
+        r"(?m)([{,]\s*)([A-Za-z_$][A-Za-z0-9_$]*)(\s*:)",
+        r'\1"\2"\3',
+        source,
+    )
+    source = re.sub(r",(\s*[}\]])", r"\1", source)
+    value: Any = json.loads(source)
+    if not isinstance(value, dict):
+        raise ValueError(f"{url} did not contain a {export_name} object")
+    return value
+
+
+def fetch_js_export(url: str, export_name: str) -> dict[str, Any]:
+    return parse_js_export(fetch_text(url), export_name, url)
+
+
 def to_id(value: str) -> str:
     return re.sub(r"[^a-z0-9]", "", value.lower())
 
@@ -170,23 +194,7 @@ def parse_type_chart(source: str) -> dict[str, dict[str, float]]:
 
 def fetch_type_chart() -> dict[str, dict[str, float]]:
     try:
-        source = fetch_text(TYPE_CHART_URL)
-        source = re.sub(
-            r"^\s*exports\.BattleTypeChart\s*=\s*",
-            "",
-            source,
-            count=1,
-        ).strip()
-        source = re.sub(r";\s*$", "", source)
-        source = re.sub(
-            r"(?m)([{,]\s*)([A-Za-z_$][A-Za-z0-9_$]*)(\s*:)",
-            r'\1"\2"\3',
-            source,
-        )
-        source = re.sub(r",(\s*[}\]])", r"\1", source)
-        chart: Any = json.loads(source)
-        if not isinstance(chart, dict):
-            raise ValueError(f"{TYPE_CHART_URL} did not contain a chart object")
+        chart = fetch_js_export(TYPE_CHART_URL, "BattleTypeChart")
         return type_chart_from_data(chart)
     except (OSError, ValueError):
         return parse_type_chart(fetch_text(TYPE_CHART_FALLBACK_URL))
@@ -448,8 +456,8 @@ def main() -> int:
     try:
         pokedex = fetch_json(POKEDEX_URL)
         moves_source = fetch_json(MOVES_URL)
-        abilities_source = fetch_json(ABILITIES_URL)
-        items_source = fetch_json(ITEMS_URL)
+        abilities_source = fetch_js_export(ABILITIES_URL, "BattleAbilities")
+        items_source = fetch_js_export(ITEMS_URL, "BattleItems")
         learnsets_source = fetch_json(LEARNSETS_URL)
         type_chart = fetch_type_chart()
 
