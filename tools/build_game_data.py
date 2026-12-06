@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import json
 import re
+import urllib.error
 import urllib.request
 from pathlib import Path
 from typing import Any
@@ -12,7 +13,15 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data"
-SHOWDOWN_DATA_URL = "https://play.pokemonshowdown.com/data/"
+POKEDEX_URL = "https://play.pokemonshowdown.com/data/pokedex.json"
+MOVES_URL = "https://play.pokemonshowdown.com/data/moves.json"
+ABILITIES_URL = "https://play.pokemonshowdown.com/data/abilities.json"
+ITEMS_URL = "https://play.pokemonshowdown.com/data/items.json"
+LEARNSETS_URL = "https://play.pokemonshowdown.com/data/learnsets.json"
+TYPE_CHART_URL = "https://play.pokemonshowdown.com/data/typechart.js"
+TYPE_CHART_FALLBACK_URL = (
+    "https://raw.githubusercontent.com/smogon/pokemon-showdown/master/data/typechart.ts"
+)
 TYPE_NAMES = (
     "Bug",
     "Dark",
@@ -75,19 +84,23 @@ SETUP_MOVES = {
 }
 
 
-def fetch_text(filename: str) -> str:
+def fetch_text(url: str) -> str:
     request = urllib.request.Request(
-        SHOWDOWN_DATA_URL + filename,
+        url,
         headers={"User-Agent": "Pokemon-Unnamed-data-builder/1.0"},
     )
-    with urllib.request.urlopen(request, timeout=60) as response:
-        return response.read().decode("utf-8")
+    try:
+        with urllib.request.urlopen(request, timeout=60) as response:
+            return response.read().decode("utf-8")
+    except urllib.error.HTTPError as error:
+        print(f"HTTP request failed for {url}: {error}")
+        raise
 
 
-def fetch_json(filename: str) -> dict[str, Any]:
-    value: Any = json.loads(fetch_text(filename))
+def fetch_json(url: str) -> dict[str, Any]:
+    value: Any = json.loads(fetch_text(url))
     if not isinstance(value, dict):
-        raise ValueError(f"{filename} did not contain a JSON object")
+        raise ValueError(f"{url} did not contain a JSON object")
     return value
 
 
@@ -107,10 +120,11 @@ def write_json(filename: str, value: Any) -> None:
 def parse_type_chart(source: str) -> dict[str, dict[str, float]]:
     """Parse Showdown's damageTaken maps into attacker-by-defender multipliers."""
     defending_chart: dict[str, dict[str, int]] = {}
+    type_names_by_id = {name.lower(): name for name in TYPE_NAMES}
     type_pattern = re.compile(r"(?m)^\s{1,4}([A-Za-z]+):\s*\{")
     for match in type_pattern.finditer(source):
-        defending_type = match.group(1)
-        if defending_type not in TYPE_NAMES:
+        defending_type = type_names_by_id.get(match.group(1).lower())
+        if defending_type is None:
             continue
         start = match.end()
         depth = 1
@@ -128,12 +142,75 @@ def parse_type_chart(source: str) -> dict[str, dict[str, float]]:
         if damage_match is None:
             continue
         values = {
-            entry.group(1): int(entry.group(2))
+            type_names_by_id[entry.group(1).lower()]: int(entry.group(2))
             for entry in re.finditer(
                 r"([A-Za-z]+):\s*([0-3])\b", damage_match.group(1)
             )
+            if entry.group(1).lower() in type_names_by_id
         }
         defending_chart[defending_type] = values
+
+    missing = sorted(set(TYPE_NAMES) - set(defending_chart))
+    if missing:
+        raise ValueError(
+            "Could not parse type chart entries for: " + ", ".join(missing)
+        )
+
+    taken_to_multiplier = {0: 1.0, 1: 2.0, 2: 0.5, 3: 0.0}
+    return {
+        attacking_type: {
+            defending_type: taken_to_multiplier[
+                defending_chart[defending_type].get(attacking_type, 0)
+            ]
+            for defending_type in TYPE_NAMES
+        }
+        for attacking_type in TYPE_NAMES
+    }
+
+
+def fetch_type_chart() -> dict[str, dict[str, float]]:
+    try:
+        source = fetch_text(TYPE_CHART_URL)
+        source = re.sub(
+            r"^\s*exports\.BattleTypeChart\s*=\s*",
+            "",
+            source,
+            count=1,
+        ).strip()
+        source = re.sub(r";\s*$", "", source)
+        source = re.sub(
+            r"(?m)([{,]\s*)([A-Za-z_$][A-Za-z0-9_$]*)(\s*:)",
+            r'\1"\2"\3',
+            source,
+        )
+        source = re.sub(r",(\s*[}\]])", r"\1", source)
+        chart: Any = json.loads(source)
+        if not isinstance(chart, dict):
+            raise ValueError(f"{TYPE_CHART_URL} did not contain a chart object")
+        return type_chart_from_data(chart)
+    except (OSError, ValueError):
+        return parse_type_chart(fetch_text(TYPE_CHART_FALLBACK_URL))
+
+
+def type_chart_from_data(
+    chart: dict[str, Any],
+) -> dict[str, dict[str, float]]:
+    type_names_by_id = {name.lower(): name for name in TYPE_NAMES}
+    defending_chart: dict[str, dict[str, int]] = {}
+    for source_type, entry in chart.items():
+        defending_type = type_names_by_id.get(source_type.lower())
+        if defending_type is None or not isinstance(entry, dict):
+            continue
+        damage_taken = entry.get("damageTaken", {})
+        if not isinstance(damage_taken, dict):
+            continue
+        defending_chart[defending_type] = {
+            type_names_by_id[source_attacker.lower()]: int(value)
+            for source_attacker, value in damage_taken.items()
+            if source_attacker.lower() in type_names_by_id
+            and isinstance(value, int)
+            and value in {0, 1, 2, 3}
+        }
 
     missing = sorted(set(TYPE_NAMES) - set(defending_chart))
     if missing:
@@ -369,12 +446,12 @@ def normalize_learnsets(
 
 def main() -> int:
     try:
-        pokedex = fetch_json("pokedex.json")
-        moves_source = fetch_json("moves.json")
-        abilities_source = fetch_json("abilities.json")
-        items_source = fetch_json("items.json")
-        learnsets_source = fetch_json("learnsets.json")
-        type_chart_source = fetch_text("typechart.js")
+        pokedex = fetch_json(POKEDEX_URL)
+        moves_source = fetch_json(MOVES_URL)
+        abilities_source = fetch_json(ABILITIES_URL)
+        items_source = fetch_json(ITEMS_URL)
+        learnsets_source = fetch_json(LEARNSETS_URL)
+        type_chart = fetch_type_chart()
 
         species = normalize_species(pokedex)
         moves = normalize_moves(moves_source)
@@ -382,7 +459,7 @@ def main() -> int:
         items = normalize_items(items_source)
         learnsets = normalize_learnsets(learnsets_source, set(moves))
 
-        write_json("type_chart.json", parse_type_chart(type_chart_source))
+        write_json("type_chart.json", type_chart)
         write_json("species.json", species)
         write_json("moves.json", moves)
         write_json("abilities.json", abilities)
