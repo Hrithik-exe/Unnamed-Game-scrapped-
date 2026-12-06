@@ -1,0 +1,5252 @@
+{
+  "abilityshield": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Ability Shield"
+  },
+  "abomasite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Abomasite"
+  },
+  "absolite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Absolite"
+  },
+  "absolitez": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Absolite Z"
+  },
+  "absorbbulb": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Absorb Bulb"
+  },
+  "adamantorb": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 60,
+    "mega_stone_target": null,
+    "name": "Adamant Orb"
+  },
+  "adrenalineorb": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Adrenaline Orb"
+  },
+  "aerodactylite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Aerodactylite"
+  },
+  "aggronite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Aggronite"
+  },
+  "aguavberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Aguav Berry"
+  },
+  "airballoon": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Air Balloon"
+  },
+  "alakazite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Alakazite"
+  },
+  "aloraichiumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Aloraichium Z"
+  },
+  "altarianite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Altarianite"
+  },
+  "ampharosite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Ampharosite"
+  },
+  "apicotberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Apicot Berry"
+  },
+  "armorfossil": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "Armor Fossil"
+  },
+  "aspearberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Aspear Berry"
+  },
+  "assaultvest": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Assault Vest"
+  },
+  "audinite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Audinite"
+  },
+  "auspiciousarmor": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Auspicious Armor"
+  },
+  "babiriberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Babiri Berry"
+  },
+  "banettite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Banettite"
+  },
+  "barbaracite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Barbaracite"
+  },
+  "baxcalibrite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Baxcalibrite"
+  },
+  "beedrillite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Beedrillite"
+  },
+  "belueberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Belue Berry"
+  },
+  "berry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Berry"
+  },
+  "berryjuice": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Berry Juice"
+  },
+  "berrysweet": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Berry Sweet"
+  },
+  "bignugget": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 130,
+    "mega_stone_target": null,
+    "name": "Big Nugget"
+  },
+  "bigroot": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Big Root"
+  },
+  "bindingband": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Binding Band"
+  },
+  "bitterberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Bitter Berry"
+  },
+  "blackbelt": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Black Belt"
+  },
+  "blackglasses": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Black Glasses"
+  },
+  "blacksludge": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Black Sludge"
+  },
+  "blastoisinite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Blastoisinite"
+  },
+  "blazikenite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Blazikenite"
+  },
+  "blukberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Bluk Berry"
+  },
+  "blunderpolicy": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Blunder Policy"
+  },
+  "boosterenergy": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Booster Energy"
+  },
+  "bottlecap": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Bottle Cap"
+  },
+  "brightpowder": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Bright Powder"
+  },
+  "buginiumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Buginium Z"
+  },
+  "bugmemory": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Bug Memory"
+  },
+  "burndrive": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Burn Drive"
+  },
+  "burntberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Burnt Berry"
+  },
+  "cameruptite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Cameruptite"
+  },
+  "cellbattery": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Cell Battery"
+  },
+  "chandelurite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Chandelurite"
+  },
+  "charcoal": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Charcoal"
+  },
+  "charizarditex": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Charizardite X"
+  },
+  "charizarditey": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Charizardite Y"
+  },
+  "chartiberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Charti Berry"
+  },
+  "cheriberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Cheri Berry"
+  },
+  "chesnaughtite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Chesnaughtite"
+  },
+  "chestoberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Chesto Berry"
+  },
+  "chilanberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Chilan Berry"
+  },
+  "chilldrive": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Chill Drive"
+  },
+  "chimechite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Chimechite"
+  },
+  "chippedpot": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Chipped Pot"
+  },
+  "choiceband": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Choice Band"
+  },
+  "choicescarf": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Choice Scarf"
+  },
+  "choicespecs": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Choice Specs"
+  },
+  "chopleberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Chople Berry"
+  },
+  "clawfossil": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "Claw Fossil"
+  },
+  "clearamulet": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Clear Amulet"
+  },
+  "clefablite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Clefablite"
+  },
+  "cloversweet": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Clover Sweet"
+  },
+  "cobaberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Coba Berry"
+  },
+  "colburberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Colbur Berry"
+  },
+  "cornerstonemask": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 60,
+    "mega_stone_target": null,
+    "name": "Cornerstone Mask"
+  },
+  "cornnberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Cornn Berry"
+  },
+  "coverfossil": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "Cover Fossil"
+  },
+  "covertcloak": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Covert Cloak"
+  },
+  "crabominite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Crabominite"
+  },
+  "crackedpot": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Cracked Pot"
+  },
+  "crucibellite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Crucibellite"
+  },
+  "custapberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Custap Berry"
+  },
+  "damprock": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 60,
+    "mega_stone_target": null,
+    "name": "Damp Rock"
+  },
+  "darkiniumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Darkinium Z"
+  },
+  "darkmemory": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Dark Memory"
+  },
+  "darkranite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Darkranite"
+  },
+  "dawnstone": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Dawn Stone"
+  },
+  "decidiumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Decidium Z"
+  },
+  "deepseascale": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Deep Sea Scale"
+  },
+  "deepseatooth": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 90,
+    "mega_stone_target": null,
+    "name": "Deep Sea Tooth"
+  },
+  "delphoxite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Delphoxite"
+  },
+  "destinyknot": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Destiny Knot"
+  },
+  "diancite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Diancite"
+  },
+  "domefossil": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "Dome Fossil"
+  },
+  "dousedrive": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Douse Drive"
+  },
+  "dracoplate": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Draco Plate"
+  },
+  "dragalgite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Dragalgite"
+  },
+  "dragonfang": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 70,
+    "mega_stone_target": null,
+    "name": "Dragon Fang"
+  },
+  "dragoninite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Dragoninite"
+  },
+  "dragoniumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Dragonium Z"
+  },
+  "dragonmemory": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Dragon Memory"
+  },
+  "dragonscale": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Dragon Scale"
+  },
+  "drampanite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Drampanite"
+  },
+  "dreadplate": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Dread Plate"
+  },
+  "dubiousdisc": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 50,
+    "mega_stone_target": null,
+    "name": "Dubious Disc"
+  },
+  "durinberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Durin Berry"
+  },
+  "duskstone": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Dusk Stone"
+  },
+  "earthplate": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Earth Plate"
+  },
+  "eelektrossite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Eelektrossite"
+  },
+  "eeviumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Eevium Z"
+  },
+  "ejectbutton": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Eject Button"
+  },
+  "ejectpack": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 50,
+    "mega_stone_target": null,
+    "name": "Eject Pack"
+  },
+  "electirizer": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Electirizer"
+  },
+  "electricmemory": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Electric Memory"
+  },
+  "electricseed": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Electric Seed"
+  },
+  "electriumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Electrium Z"
+  },
+  "emboarite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Emboarite"
+  },
+  "enigmaberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Enigma Berry"
+  },
+  "eviolite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 40,
+    "mega_stone_target": null,
+    "name": "Eviolite"
+  },
+  "excadrite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Excadrite"
+  },
+  "expertbelt": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Expert Belt"
+  },
+  "fairiumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Fairium Z"
+  },
+  "fairyfeather": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Fairy Feather"
+  },
+  "fairymemory": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Fairy Memory"
+  },
+  "falinksite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Falinksite"
+  },
+  "feraligite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Feraligite"
+  },
+  "fightingmemory": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Fighting Memory"
+  },
+  "fightiniumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Fightinium Z"
+  },
+  "figyberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Figy Berry"
+  },
+  "firememory": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Fire Memory"
+  },
+  "firestone": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Fire Stone"
+  },
+  "firiumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Firium Z"
+  },
+  "fistplate": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Fist Plate"
+  },
+  "flameorb": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Flame Orb"
+  },
+  "flameplate": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Flame Plate"
+  },
+  "floatstone": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Float Stone"
+  },
+  "floettite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Floettite"
+  },
+  "flowersweet": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Flower Sweet"
+  },
+  "flyingmemory": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Flying Memory"
+  },
+  "flyiniumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Flyinium Z"
+  },
+  "focusband": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Focus Band"
+  },
+  "focussash": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Focus Sash"
+  },
+  "fossilizedbird": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "Fossilized Bird"
+  },
+  "fossilizeddino": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "Fossilized Dino"
+  },
+  "fossilizeddrake": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "Fossilized Drake"
+  },
+  "fossilizedfish": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "Fossilized Fish"
+  },
+  "froslassite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Froslassite"
+  },
+  "fullincense": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Full Incense"
+  },
+  "galaricacuff": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Galarica Cuff"
+  },
+  "galaricawreath": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Galarica Wreath"
+  },
+  "galladite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Galladite"
+  },
+  "ganlonberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Ganlon Berry"
+  },
+  "garchompite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Garchompite"
+  },
+  "garchompitez": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Garchompite Z"
+  },
+  "gardevoirite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Gardevoirite"
+  },
+  "gengarite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Gengarite"
+  },
+  "ghostiumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Ghostium Z"
+  },
+  "ghostmemory": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Ghost Memory"
+  },
+  "glalitite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Glalitite"
+  },
+  "glimmoranite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Glimmoranite"
+  },
+  "goldberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Gold Berry"
+  },
+  "goldbottlecap": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Gold Bottle Cap"
+  },
+  "golisopite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Golisopite"
+  },
+  "golurkite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Golurkite"
+  },
+  "grassiumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Grassium Z"
+  },
+  "grassmemory": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Grass Memory"
+  },
+  "grassyseed": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Grassy Seed"
+  },
+  "greninjite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Greninjite"
+  },
+  "grepaberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Grepa Berry"
+  },
+  "gripclaw": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 90,
+    "mega_stone_target": null,
+    "name": "Grip Claw"
+  },
+  "griseousorb": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 60,
+    "mega_stone_target": null,
+    "name": "Griseous Orb"
+  },
+  "groundiumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Groundium Z"
+  },
+  "groundmemory": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Ground Memory"
+  },
+  "gyaradosite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Gyaradosite"
+  },
+  "habanberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Haban Berry"
+  },
+  "hardstone": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "Hard Stone"
+  },
+  "hawluchanite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Hawluchanite"
+  },
+  "hearthflamemask": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 60,
+    "mega_stone_target": null,
+    "name": "Hearthflame Mask"
+  },
+  "heatranite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Heatranite"
+  },
+  "heatrock": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 60,
+    "mega_stone_target": null,
+    "name": "Heat Rock"
+  },
+  "heavydutyboots": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Heavy-Duty Boots"
+  },
+  "helixfossil": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "Helix Fossil"
+  },
+  "heracronite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Heracronite"
+  },
+  "hondewberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Hondew Berry"
+  },
+  "houndoominite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Houndoominite"
+  },
+  "iapapaberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Iapapa Berry"
+  },
+  "iceberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Ice Berry"
+  },
+  "icememory": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Ice Memory"
+  },
+  "icestone": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Ice Stone"
+  },
+  "icicleplate": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Icicle Plate"
+  },
+  "iciumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Icium Z"
+  },
+  "icyrock": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 40,
+    "mega_stone_target": null,
+    "name": "Icy Rock"
+  },
+  "inciniumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Incinium Z"
+  },
+  "insectplate": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Insect Plate"
+  },
+  "ironball": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 130,
+    "mega_stone_target": null,
+    "name": "Iron Ball"
+  },
+  "ironplate": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Iron Plate"
+  },
+  "jabocaberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Jaboca Berry"
+  },
+  "jawfossil": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "Jaw Fossil"
+  },
+  "kangaskhanite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Kangaskhanite"
+  },
+  "kasibberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Kasib Berry"
+  },
+  "kebiaberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Kebia Berry"
+  },
+  "keeberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Kee Berry"
+  },
+  "kelpsyberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Kelpsy Berry"
+  },
+  "kingsrock": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "King's Rock"
+  },
+  "kommoniumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Kommonium Z"
+  },
+  "laggingtail": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Lagging Tail"
+  },
+  "lansatberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Lansat Berry"
+  },
+  "latiasite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Latiasite"
+  },
+  "latiosite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Latiosite"
+  },
+  "laxincense": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Lax Incense"
+  },
+  "leafstone": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Leaf Stone"
+  },
+  "leek": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 60,
+    "mega_stone_target": null,
+    "name": "Leek"
+  },
+  "leftovers": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Leftovers"
+  },
+  "leppaberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Leppa Berry"
+  },
+  "liechiberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Liechi Berry"
+  },
+  "lifeorb": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Life Orb"
+  },
+  "lightball": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Light Ball"
+  },
+  "lightclay": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Light Clay"
+  },
+  "loadeddice": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Loaded Dice"
+  },
+  "lopunnite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Lopunnite"
+  },
+  "lovesweet": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Love Sweet"
+  },
+  "lucarionite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Lucarionite"
+  },
+  "lucarionitez": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Lucarionite Z"
+  },
+  "luckypunch": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 40,
+    "mega_stone_target": null,
+    "name": "Lucky Punch"
+  },
+  "lumberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Lum Berry"
+  },
+  "luminousmoss": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Luminous Moss"
+  },
+  "lunaliumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Lunalium Z"
+  },
+  "lustrousorb": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 60,
+    "mega_stone_target": null,
+    "name": "Lustrous Orb"
+  },
+  "lycaniumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Lycanium Z"
+  },
+  "machobrace": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 60,
+    "mega_stone_target": null,
+    "name": "Macho Brace"
+  },
+  "magearnite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Magearnite"
+  },
+  "magmarizer": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Magmarizer"
+  },
+  "magnet": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Magnet"
+  },
+  "magoberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Mago Berry"
+  },
+  "magostberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Magost Berry"
+  },
+  "malamarite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Malamarite"
+  },
+  "maliciousarmor": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Malicious Armor"
+  },
+  "manectite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Manectite"
+  },
+  "marangaberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Maranga Berry"
+  },
+  "marshadiumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Marshadium Z"
+  },
+  "masterpieceteacup": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Masterpiece Teacup"
+  },
+  "mawilite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Mawilite"
+  },
+  "meadowplate": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Meadow Plate"
+  },
+  "medichamite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Medichamite"
+  },
+  "meganiumite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Meganiumite"
+  },
+  "mentalherb": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Mental Herb"
+  },
+  "meowsticite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Meowsticite"
+  },
+  "metagrossite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Metagrossite"
+  },
+  "metalcoat": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Metal Coat"
+  },
+  "metalpowder": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Metal Powder"
+  },
+  "metronome": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Metronome"
+  },
+  "mewniumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Mewnium Z"
+  },
+  "mewtwonitex": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Mewtwonite X"
+  },
+  "mewtwonitey": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Mewtwonite Y"
+  },
+  "micleberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Micle Berry"
+  },
+  "mimikiumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Mimikium Z"
+  },
+  "mindplate": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Mind Plate"
+  },
+  "mintberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Mint Berry"
+  },
+  "miracleberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Miracle Berry"
+  },
+  "miracleseed": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Miracle Seed"
+  },
+  "mirrorherb": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Mirror Herb"
+  },
+  "mistyseed": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Misty Seed"
+  },
+  "moonstone": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Moon Stone"
+  },
+  "muscleband": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Muscle Band"
+  },
+  "mysteryberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Mystery Berry"
+  },
+  "mysticwater": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Mystic Water"
+  },
+  "nanabberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Nanab Berry"
+  },
+  "nevermeltice": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Never-Melt Ice"
+  },
+  "nomelberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Nomel Berry"
+  },
+  "normaliumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Normalium Z"
+  },
+  "occaberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Occa Berry"
+  },
+  "oddincense": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Odd Incense"
+  },
+  "oldamber": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "Old Amber"
+  },
+  "oranberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Oran Berry"
+  },
+  "ovalstone": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Oval Stone"
+  },
+  "pamtreberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Pamtre Berry"
+  },
+  "passhoberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Passho Berry"
+  },
+  "payapaberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Payapa Berry"
+  },
+  "pechaberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Pecha Berry"
+  },
+  "persimberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Persim Berry"
+  },
+  "petayaberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Petaya Berry"
+  },
+  "pidgeotite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Pidgeotite"
+  },
+  "pikaniumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Pikanium Z"
+  },
+  "pikashuniumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Pikashunium Z"
+  },
+  "pinapberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Pinap Berry"
+  },
+  "pinsirite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Pinsirite"
+  },
+  "pixieplate": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Pixie Plate"
+  },
+  "plumefossil": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "Plume Fossil"
+  },
+  "poisonbarb": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 70,
+    "mega_stone_target": null,
+    "name": "Poison Barb"
+  },
+  "poisoniumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Poisonium Z"
+  },
+  "poisonmemory": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Poison Memory"
+  },
+  "pomegberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Pomeg Berry"
+  },
+  "poweranklet": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 70,
+    "mega_stone_target": null,
+    "name": "Power Anklet"
+  },
+  "powerband": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 70,
+    "mega_stone_target": null,
+    "name": "Power Band"
+  },
+  "powerbelt": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 70,
+    "mega_stone_target": null,
+    "name": "Power Belt"
+  },
+  "powerbracer": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 70,
+    "mega_stone_target": null,
+    "name": "Power Bracer"
+  },
+  "powerherb": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Power Herb"
+  },
+  "powerlens": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 70,
+    "mega_stone_target": null,
+    "name": "Power Lens"
+  },
+  "powerweight": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 70,
+    "mega_stone_target": null,
+    "name": "Power Weight"
+  },
+  "prettyfeather": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 20,
+    "mega_stone_target": null,
+    "name": "Pretty Feather"
+  },
+  "primariumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Primarium Z"
+  },
+  "prismscale": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Prism Scale"
+  },
+  "protectivepads": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Protective Pads"
+  },
+  "protector": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Protector"
+  },
+  "przcureberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "PRZ Cure Berry"
+  },
+  "psncureberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "PSN Cure Berry"
+  },
+  "psychicmemory": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Psychic Memory"
+  },
+  "psychicseed": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Psychic Seed"
+  },
+  "psychiumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Psychium Z"
+  },
+  "punchingglove": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Punching Glove"
+  },
+  "pyroarite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Pyroarite"
+  },
+  "qualotberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Qualot Berry"
+  },
+  "quickclaw": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Quick Claw"
+  },
+  "quickpowder": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Quick Powder"
+  },
+  "rabutaberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Rabuta Berry"
+  },
+  "raichunitex": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Raichunite X"
+  },
+  "raichunitey": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Raichunite Y"
+  },
+  "rarebone": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "Rare Bone"
+  },
+  "rawstberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Rawst Berry"
+  },
+  "razorclaw": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Razor Claw"
+  },
+  "razorfang": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Razor Fang"
+  },
+  "razzberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Razz Berry"
+  },
+  "reapercloth": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Reaper Cloth"
+  },
+  "redcard": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Red Card"
+  },
+  "ribbonsweet": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Ribbon Sweet"
+  },
+  "rindoberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Rindo Berry"
+  },
+  "ringtarget": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Ring Target"
+  },
+  "rockincense": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Rock Incense"
+  },
+  "rockiumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Rockium Z"
+  },
+  "rockmemory": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Rock Memory"
+  },
+  "rockyhelmet": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 60,
+    "mega_stone_target": null,
+    "name": "Rocky Helmet"
+  },
+  "roomservice": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "Room Service"
+  },
+  "rootfossil": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "Root Fossil"
+  },
+  "roseincense": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Rose Incense"
+  },
+  "roseliberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Roseli Berry"
+  },
+  "rowapberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Rowap Berry"
+  },
+  "sablenite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Sablenite"
+  },
+  "sachet": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Sachet"
+  },
+  "safetygoggles": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Safety Goggles"
+  },
+  "sailfossil": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "Sail Fossil"
+  },
+  "salacberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Salac Berry"
+  },
+  "salamencite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Salamencite"
+  },
+  "sceptilite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Sceptilite"
+  },
+  "scizorite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Scizorite"
+  },
+  "scolipite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Scolipite"
+  },
+  "scopelens": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Scope Lens"
+  },
+  "scovillainite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Scovillainite"
+  },
+  "scraftinite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Scraftinite"
+  },
+  "seaincense": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Sea Incense"
+  },
+  "sharpbeak": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 50,
+    "mega_stone_target": null,
+    "name": "Sharp Beak"
+  },
+  "sharpedonite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Sharpedonite"
+  },
+  "shedshell": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Shed Shell"
+  },
+  "shellbell": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Shell Bell"
+  },
+  "shinystone": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Shiny Stone"
+  },
+  "shockdrive": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Shock Drive"
+  },
+  "shucaberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Shuca Berry"
+  },
+  "silkscarf": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Silk Scarf"
+  },
+  "silverpowder": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Silver Powder"
+  },
+  "sitrusberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Sitrus Berry"
+  },
+  "skarmorite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Skarmorite"
+  },
+  "skullfossil": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "Skull Fossil"
+  },
+  "skyplate": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Sky Plate"
+  },
+  "slowbronite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Slowbronite"
+  },
+  "smoothrock": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Smooth Rock"
+  },
+  "snorliumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Snorlium Z"
+  },
+  "snowball": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Snowball"
+  },
+  "softsand": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Soft Sand"
+  },
+  "solganiumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Solganium Z"
+  },
+  "souldew": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Soul Dew"
+  },
+  "spelltag": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Spell Tag"
+  },
+  "spelonberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Spelon Berry"
+  },
+  "splashplate": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Splash Plate"
+  },
+  "spookyplate": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Spooky Plate"
+  },
+  "staraptite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Staraptite"
+  },
+  "starfberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Starf Berry"
+  },
+  "starminite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Starminite"
+  },
+  "starsweet": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Star Sweet"
+  },
+  "steeliumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Steelium Z"
+  },
+  "steelixite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Steelixite"
+  },
+  "steelmemory": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Steel Memory"
+  },
+  "stick": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 60,
+    "mega_stone_target": null,
+    "name": "Stick"
+  },
+  "stickybarb": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Sticky Barb"
+  },
+  "stoneplate": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Stone Plate"
+  },
+  "strawberrysweet": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Strawberry Sweet"
+  },
+  "sunstone": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Sun Stone"
+  },
+  "swampertite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Swampertite"
+  },
+  "sweetapple": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Sweet Apple"
+  },
+  "syrupyapple": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Syrupy Apple"
+  },
+  "tamatoberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Tamato Berry"
+  },
+  "tangaberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Tanga Berry"
+  },
+  "tapuniumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Tapunium Z"
+  },
+  "tartapple": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Tart Apple"
+  },
+  "tatsugirinite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Tatsugirinite"
+  },
+  "terrainextender": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 60,
+    "mega_stone_target": null,
+    "name": "Terrain Extender"
+  },
+  "thickclub": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 90,
+    "mega_stone_target": null,
+    "name": "Thick Club"
+  },
+  "throatspray": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Throat Spray"
+  },
+  "thunderstone": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Thunder Stone"
+  },
+  "toxicorb": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Toxic Orb"
+  },
+  "toxicplate": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Toxic Plate"
+  },
+  "tr00": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR00"
+  },
+  "tr01": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 85,
+    "mega_stone_target": null,
+    "name": "TR01"
+  },
+  "tr02": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 90,
+    "mega_stone_target": null,
+    "name": "TR02"
+  },
+  "tr03": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 110,
+    "mega_stone_target": null,
+    "name": "TR03"
+  },
+  "tr04": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 90,
+    "mega_stone_target": null,
+    "name": "TR04"
+  },
+  "tr05": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 90,
+    "mega_stone_target": null,
+    "name": "TR05"
+  },
+  "tr06": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 110,
+    "mega_stone_target": null,
+    "name": "TR06"
+  },
+  "tr07": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR07"
+  },
+  "tr08": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 90,
+    "mega_stone_target": null,
+    "name": "TR08"
+  },
+  "tr09": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 110,
+    "mega_stone_target": null,
+    "name": "TR09"
+  },
+  "tr10": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "TR10"
+  },
+  "tr11": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 90,
+    "mega_stone_target": null,
+    "name": "TR11"
+  },
+  "tr12": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR12"
+  },
+  "tr13": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR13"
+  },
+  "tr14": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR14"
+  },
+  "tr15": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 110,
+    "mega_stone_target": null,
+    "name": "TR15"
+  },
+  "tr16": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR16"
+  },
+  "tr17": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR17"
+  },
+  "tr18": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR18"
+  },
+  "tr19": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR19"
+  },
+  "tr20": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR20"
+  },
+  "tr21": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR21"
+  },
+  "tr22": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 90,
+    "mega_stone_target": null,
+    "name": "TR22"
+  },
+  "tr23": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR23"
+  },
+  "tr24": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 120,
+    "mega_stone_target": null,
+    "name": "TR24"
+  },
+  "tr25": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR25"
+  },
+  "tr26": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR26"
+  },
+  "tr27": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR27"
+  },
+  "tr28": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 120,
+    "mega_stone_target": null,
+    "name": "TR28"
+  },
+  "tr29": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR29"
+  },
+  "tr30": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR30"
+  },
+  "tr31": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "TR31"
+  },
+  "tr32": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR32"
+  },
+  "tr33": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR33"
+  },
+  "tr34": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 120,
+    "mega_stone_target": null,
+    "name": "TR34"
+  },
+  "tr35": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 90,
+    "mega_stone_target": null,
+    "name": "TR35"
+  },
+  "tr36": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 95,
+    "mega_stone_target": null,
+    "name": "TR36"
+  },
+  "tr37": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR37"
+  },
+  "tr38": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR38"
+  },
+  "tr39": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 120,
+    "mega_stone_target": null,
+    "name": "TR39"
+  },
+  "tr40": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR40"
+  },
+  "tr41": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 85,
+    "mega_stone_target": null,
+    "name": "TR41"
+  },
+  "tr42": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 90,
+    "mega_stone_target": null,
+    "name": "TR42"
+  },
+  "tr43": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 130,
+    "mega_stone_target": null,
+    "name": "TR43"
+  },
+  "tr44": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR44"
+  },
+  "tr45": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 90,
+    "mega_stone_target": null,
+    "name": "TR45"
+  },
+  "tr46": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR46"
+  },
+  "tr47": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR47"
+  },
+  "tr48": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR48"
+  },
+  "tr49": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR49"
+  },
+  "tr50": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 90,
+    "mega_stone_target": null,
+    "name": "TR50"
+  },
+  "tr51": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR51"
+  },
+  "tr52": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR52"
+  },
+  "tr53": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 120,
+    "mega_stone_target": null,
+    "name": "TR53"
+  },
+  "tr54": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR54"
+  },
+  "tr55": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 120,
+    "mega_stone_target": null,
+    "name": "TR55"
+  },
+  "tr56": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR56"
+  },
+  "tr57": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR57"
+  },
+  "tr58": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR58"
+  },
+  "tr59": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR59"
+  },
+  "tr60": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR60"
+  },
+  "tr61": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 90,
+    "mega_stone_target": null,
+    "name": "TR61"
+  },
+  "tr62": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 85,
+    "mega_stone_target": null,
+    "name": "TR62"
+  },
+  "tr63": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR63"
+  },
+  "tr64": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 120,
+    "mega_stone_target": null,
+    "name": "TR64"
+  },
+  "tr65": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 90,
+    "mega_stone_target": null,
+    "name": "TR65"
+  },
+  "tr66": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 120,
+    "mega_stone_target": null,
+    "name": "TR66"
+  },
+  "tr67": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 90,
+    "mega_stone_target": null,
+    "name": "TR67"
+  },
+  "tr68": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR68"
+  },
+  "tr69": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR69"
+  },
+  "tr70": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR70"
+  },
+  "tr71": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 130,
+    "mega_stone_target": null,
+    "name": "TR71"
+  },
+  "tr72": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 120,
+    "mega_stone_target": null,
+    "name": "TR72"
+  },
+  "tr73": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 120,
+    "mega_stone_target": null,
+    "name": "TR73"
+  },
+  "tr74": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR74"
+  },
+  "tr75": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 100,
+    "mega_stone_target": null,
+    "name": "TR75"
+  },
+  "tr76": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR76"
+  },
+  "tr77": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR77"
+  },
+  "tr78": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 95,
+    "mega_stone_target": null,
+    "name": "TR78"
+  },
+  "tr79": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR79"
+  },
+  "tr80": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR80"
+  },
+  "tr81": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 95,
+    "mega_stone_target": null,
+    "name": "TR81"
+  },
+  "tr82": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 20,
+    "mega_stone_target": null,
+    "name": "TR82"
+  },
+  "tr83": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR83"
+  },
+  "tr84": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR84"
+  },
+  "tr85": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR85"
+  },
+  "tr86": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 90,
+    "mega_stone_target": null,
+    "name": "TR86"
+  },
+  "tr87": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR87"
+  },
+  "tr88": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR88"
+  },
+  "tr89": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 110,
+    "mega_stone_target": null,
+    "name": "TR89"
+  },
+  "tr90": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 90,
+    "mega_stone_target": null,
+    "name": "TR90"
+  },
+  "tr91": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "TR91"
+  },
+  "tr92": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR92"
+  },
+  "tr93": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 85,
+    "mega_stone_target": null,
+    "name": "TR93"
+  },
+  "tr94": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 95,
+    "mega_stone_target": null,
+    "name": "TR94"
+  },
+  "tr95": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR95"
+  },
+  "tr96": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 90,
+    "mega_stone_target": null,
+    "name": "TR96"
+  },
+  "tr97": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 85,
+    "mega_stone_target": null,
+    "name": "TR97"
+  },
+  "tr98": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 85,
+    "mega_stone_target": null,
+    "name": "TR98"
+  },
+  "tr99": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "TR99"
+  },
+  "twistedspoon": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Twisted Spoon"
+  },
+  "tyranitarite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Tyranitarite"
+  },
+  "ultranecroziumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Ultranecrozium Z"
+  },
+  "unremarkableteacup": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Unremarkable Teacup"
+  },
+  "upgrade": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Up-Grade"
+  },
+  "utilityumbrella": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 60,
+    "mega_stone_target": null,
+    "name": "Utility Umbrella"
+  },
+  "venusaurite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Venusaurite"
+  },
+  "victreebelite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Victreebelite"
+  },
+  "vilevial": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 60,
+    "mega_stone_target": null,
+    "name": "Vile Vial"
+  },
+  "wacanberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Wacan Berry"
+  },
+  "wateriumz": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Waterium Z"
+  },
+  "watermemory": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Water Memory"
+  },
+  "waterstone": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 30,
+    "mega_stone_target": null,
+    "name": "Water Stone"
+  },
+  "watmelberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Watmel Berry"
+  },
+  "waveincense": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Wave Incense"
+  },
+  "weaknesspolicy": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Weakness Policy"
+  },
+  "wellspringmask": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 60,
+    "mega_stone_target": null,
+    "name": "Wellspring Mask"
+  },
+  "wepearberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Wepear Berry"
+  },
+  "whippeddream": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 80,
+    "mega_stone_target": null,
+    "name": "Whipped Dream"
+  },
+  "whiteherb": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "White Herb"
+  },
+  "widelens": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Wide Lens"
+  },
+  "wikiberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Wiki Berry"
+  },
+  "wiseglasses": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Wise Glasses"
+  },
+  "yacheberry": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": true
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Yache Berry"
+  },
+  "zapplate": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Zap Plate"
+  },
+  "zeraorite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Zeraorite"
+  },
+  "zoomlens": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 10,
+    "mega_stone_target": null,
+    "name": "Zoom Lens"
+  },
+  "zygardite": {
+    "berry_flags": {
+      "has_berry_effect": false,
+      "is_berry": false
+    },
+    "description": "",
+    "fling_power": 0,
+    "mega_stone_target": null,
+    "name": "Zygardite"
+  }
+}

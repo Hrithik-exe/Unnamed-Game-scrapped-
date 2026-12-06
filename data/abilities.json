@@ -1,0 +1,1612 @@
+{
+  "adaptability": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Adaptability"
+  },
+  "aerilate": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Aerilate"
+  },
+  "aftermath": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Aftermath"
+  },
+  "airlock": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Air Lock"
+  },
+  "analytic": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Analytic"
+  },
+  "angerpoint": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Anger Point"
+  },
+  "angershell": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Anger Shell"
+  },
+  "anticipation": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Anticipation"
+  },
+  "arenatrap": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Arena Trap"
+  },
+  "armortail": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Armor Tail"
+  },
+  "aromaveil": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Aroma Veil"
+  },
+  "asoneglastrier": {
+    "description": "",
+    "hook_categories": [],
+    "name": "As One (Glastrier)"
+  },
+  "asonespectrier": {
+    "description": "",
+    "hook_categories": [],
+    "name": "As One (Spectrier)"
+  },
+  "aurabreak": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Aura Break"
+  },
+  "auraguard": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Aura Guard"
+  },
+  "baddreams": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Bad Dreams"
+  },
+  "ballfetch": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Ball Fetch"
+  },
+  "battery": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Battery"
+  },
+  "battlearmor": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Battle Armor"
+  },
+  "battlebond": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Battle Bond"
+  },
+  "beadsofruin": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Beads of Ruin"
+  },
+  "beastboost": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Beast Boost"
+  },
+  "berserk": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Berserk"
+  },
+  "bigpecks": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Big Pecks"
+  },
+  "blaze": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Blaze"
+  },
+  "bulletproof": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Bulletproof"
+  },
+  "cheekpouch": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Cheek Pouch"
+  },
+  "chillingneigh": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Chilling Neigh"
+  },
+  "chlorophyll": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Chlorophyll"
+  },
+  "clearbody": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Clear Body"
+  },
+  "cloudnine": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Cloud Nine"
+  },
+  "colorchange": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Color Change"
+  },
+  "comatose": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Comatose"
+  },
+  "commander": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Commander"
+  },
+  "competitive": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Competitive"
+  },
+  "compoundeyes": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Compound Eyes"
+  },
+  "contrary": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Contrary"
+  },
+  "corrosion": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Corrosion"
+  },
+  "costar": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Costar"
+  },
+  "cottondown": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Cotton Down"
+  },
+  "cudchew": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Cud Chew"
+  },
+  "curiousmedicine": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Curious Medicine"
+  },
+  "cursedbody": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Cursed Body"
+  },
+  "cutecharm": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Cute Charm"
+  },
+  "damp": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Damp"
+  },
+  "dancer": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Dancer"
+  },
+  "darkaura": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Dark Aura"
+  },
+  "dauntlessshield": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Dauntless Shield"
+  },
+  "dazzling": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Dazzling"
+  },
+  "defeatist": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Defeatist"
+  },
+  "defiant": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Defiant"
+  },
+  "deltastream": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Delta Stream"
+  },
+  "desolateland": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Desolate Land"
+  },
+  "disguise": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Disguise"
+  },
+  "download": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Download"
+  },
+  "dragonize": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Dragonize"
+  },
+  "dragonsmaw": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Dragon's Maw"
+  },
+  "drizzle": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Drizzle"
+  },
+  "drought": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Drought"
+  },
+  "dryskin": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Dry Skin"
+  },
+  "earlybird": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Early Bird"
+  },
+  "eartheater": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Earth Eater"
+  },
+  "eelevate": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Eelevate"
+  },
+  "effectspore": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Effect Spore"
+  },
+  "electricsurge": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Electric Surge"
+  },
+  "electromorphosis": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Electromorphosis"
+  },
+  "embodyaspectcornerstone": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Embody Aspect (Cornerstone)"
+  },
+  "embodyaspecthearthflame": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Embody Aspect (Hearthflame)"
+  },
+  "embodyaspectteal": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Embody Aspect (Teal)"
+  },
+  "embodyaspectwellspring": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Embody Aspect (Wellspring)"
+  },
+  "emergencyexit": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Emergency Exit"
+  },
+  "fairyaura": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Fairy Aura"
+  },
+  "filter": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Filter"
+  },
+  "firemane": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Fire Mane"
+  },
+  "flamebody": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Flame Body"
+  },
+  "flareboost": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Flare Boost"
+  },
+  "flashfire": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Flash Fire"
+  },
+  "flowergift": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Flower Gift"
+  },
+  "flowerveil": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Flower Veil"
+  },
+  "fluffy": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Fluffy"
+  },
+  "forecast": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Forecast"
+  },
+  "forewarn": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Forewarn"
+  },
+  "friendguard": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Friend Guard"
+  },
+  "frisk": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Frisk"
+  },
+  "fullmetalbody": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Full Metal Body"
+  },
+  "furcoat": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Fur Coat"
+  },
+  "galewings": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Gale Wings"
+  },
+  "galvanize": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Galvanize"
+  },
+  "gluttony": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Gluttony"
+  },
+  "goodasgold": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Good as Gold"
+  },
+  "gooey": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Gooey"
+  },
+  "gorillatactics": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Gorilla Tactics"
+  },
+  "grasspelt": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Grass Pelt"
+  },
+  "grassysurge": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Grassy Surge"
+  },
+  "grimneigh": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Grim Neigh"
+  },
+  "guarddog": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Guard Dog"
+  },
+  "gulpmissile": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Gulp Missile"
+  },
+  "guts": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Guts"
+  },
+  "hadronengine": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Hadron Engine"
+  },
+  "harvest": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Harvest"
+  },
+  "healer": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Healer"
+  },
+  "heatproof": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Heatproof"
+  },
+  "heavymetal": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Heavy Metal"
+  },
+  "honeygather": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Honey Gather"
+  },
+  "hospitality": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Hospitality"
+  },
+  "hugepower": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Huge Power"
+  },
+  "hungerswitch": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Hunger Switch"
+  },
+  "hustle": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Hustle"
+  },
+  "hydration": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Hydration"
+  },
+  "hypercutter": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Hyper Cutter"
+  },
+  "icebody": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Ice Body"
+  },
+  "iceface": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Ice Face"
+  },
+  "icescales": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Ice Scales"
+  },
+  "illuminate": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Illuminate"
+  },
+  "illusion": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Illusion"
+  },
+  "immunity": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Immunity"
+  },
+  "imposter": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Imposter"
+  },
+  "infiltrator": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Infiltrator"
+  },
+  "innardsout": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Innards Out"
+  },
+  "innerfocus": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Inner Focus"
+  },
+  "insomnia": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Insomnia"
+  },
+  "intimidate": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Intimidate"
+  },
+  "intrepidsword": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Intrepid Sword"
+  },
+  "ironbarbs": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Iron Barbs"
+  },
+  "ironfist": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Iron Fist"
+  },
+  "justified": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Justified"
+  },
+  "keeneye": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Keen Eye"
+  },
+  "klutz": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Klutz"
+  },
+  "leafguard": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Leaf Guard"
+  },
+  "levitate": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Levitate"
+  },
+  "libero": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Libero"
+  },
+  "lightmetal": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Light Metal"
+  },
+  "lightningrod": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Lightning Rod"
+  },
+  "limber": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Limber"
+  },
+  "lingeringaroma": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Lingering Aroma"
+  },
+  "liquidooze": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Liquid Ooze"
+  },
+  "liquidvoice": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Liquid Voice"
+  },
+  "longreach": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Long Reach"
+  },
+  "magicbounce": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Magic Bounce"
+  },
+  "magicguard": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Magic Guard"
+  },
+  "magician": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Magician"
+  },
+  "magmaarmor": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Magma Armor"
+  },
+  "magnetpull": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Magnet Pull"
+  },
+  "marvelscale": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Marvel Scale"
+  },
+  "megalauncher": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Mega Launcher"
+  },
+  "megasol": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Mega Sol"
+  },
+  "merciless": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Merciless"
+  },
+  "mimicry": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Mimicry"
+  },
+  "mindseye": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Mind's Eye"
+  },
+  "minus": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Minus"
+  },
+  "mirrorarmor": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Mirror Armor"
+  },
+  "mistysurge": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Misty Surge"
+  },
+  "moldbreaker": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Mold Breaker"
+  },
+  "moody": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Moody"
+  },
+  "motordrive": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Motor Drive"
+  },
+  "mountaineer": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Mountaineer"
+  },
+  "moxie": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Moxie"
+  },
+  "multiscale": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Multiscale"
+  },
+  "multitype": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Multitype"
+  },
+  "mummy": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Mummy"
+  },
+  "myceliummight": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Mycelium Might"
+  },
+  "naturalcure": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Natural Cure"
+  },
+  "neuroforce": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Neuroforce"
+  },
+  "neutralizinggas": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Neutralizing Gas"
+  },
+  "noability": {
+    "description": "",
+    "hook_categories": [],
+    "name": "No Ability"
+  },
+  "noguard": {
+    "description": "",
+    "hook_categories": [],
+    "name": "No Guard"
+  },
+  "normalize": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Normalize"
+  },
+  "oblivious": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Oblivious"
+  },
+  "opportunist": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Opportunist"
+  },
+  "orichalcumpulse": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Orichalcum Pulse"
+  },
+  "overcoat": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Overcoat"
+  },
+  "overgrow": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Overgrow"
+  },
+  "owntempo": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Own Tempo"
+  },
+  "parentalbond": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Parental Bond"
+  },
+  "pastelveil": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Pastel Veil"
+  },
+  "perishbody": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Perish Body"
+  },
+  "persistent": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Persistent"
+  },
+  "pickpocket": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Pickpocket"
+  },
+  "pickup": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Pickup"
+  },
+  "piercingdrill": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Piercing Drill"
+  },
+  "pixilate": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Pixilate"
+  },
+  "plus": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Plus"
+  },
+  "poisonheal": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Poison Heal"
+  },
+  "poisonpoint": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Poison Point"
+  },
+  "poisonpuppeteer": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Poison Puppeteer"
+  },
+  "poisontouch": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Poison Touch"
+  },
+  "powerconstruct": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Power Construct"
+  },
+  "powerofalchemy": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Power of Alchemy"
+  },
+  "powerspot": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Power Spot"
+  },
+  "prankster": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Prankster"
+  },
+  "pressure": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Pressure"
+  },
+  "primordialsea": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Primordial Sea"
+  },
+  "prismarmor": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Prism Armor"
+  },
+  "propellertail": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Propeller Tail"
+  },
+  "protean": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Protean"
+  },
+  "protosynthesis": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Protosynthesis"
+  },
+  "psychicsurge": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Psychic Surge"
+  },
+  "punkrock": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Punk Rock"
+  },
+  "purepower": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Pure Power"
+  },
+  "purifyingsalt": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Purifying Salt"
+  },
+  "quarkdrive": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Quark Drive"
+  },
+  "queenlymajesty": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Queenly Majesty"
+  },
+  "quickdraw": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Quick Draw"
+  },
+  "quickfeet": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Quick Feet"
+  },
+  "raindish": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Rain Dish"
+  },
+  "rattled": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Rattled"
+  },
+  "rebound": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Rebound"
+  },
+  "receiver": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Receiver"
+  },
+  "reckless": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Reckless"
+  },
+  "refrigerate": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Refrigerate"
+  },
+  "regenerator": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Regenerator"
+  },
+  "ripen": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Ripen"
+  },
+  "rivalry": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Rivalry"
+  },
+  "rkssystem": {
+    "description": "",
+    "hook_categories": [],
+    "name": "RKS System"
+  },
+  "rockhead": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Rock Head"
+  },
+  "rockypayload": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Rocky Payload"
+  },
+  "roughskin": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Rough Skin"
+  },
+  "runaway": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Run Away"
+  },
+  "sandforce": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Sand Force"
+  },
+  "sandrush": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Sand Rush"
+  },
+  "sandspit": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Sand Spit"
+  },
+  "sandstream": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Sand Stream"
+  },
+  "sandveil": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Sand Veil"
+  },
+  "sapsipper": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Sap Sipper"
+  },
+  "schooling": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Schooling"
+  },
+  "scrappy": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Scrappy"
+  },
+  "screencleaner": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Screen Cleaner"
+  },
+  "seedsower": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Seed Sower"
+  },
+  "serenegrace": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Serene Grace"
+  },
+  "shadowshield": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Shadow Shield"
+  },
+  "shadowtag": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Shadow Tag"
+  },
+  "sharpness": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Sharpness"
+  },
+  "shedskin": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Shed Skin"
+  },
+  "sheerforce": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Sheer Force"
+  },
+  "shellarmor": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Shell Armor"
+  },
+  "shielddust": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Shield Dust"
+  },
+  "shieldsdown": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Shields Down"
+  },
+  "simple": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Simple"
+  },
+  "skilllink": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Skill Link"
+  },
+  "slowstart": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Slow Start"
+  },
+  "slushrush": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Slush Rush"
+  },
+  "sniper": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Sniper"
+  },
+  "snowcloak": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Snow Cloak"
+  },
+  "snowwarning": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Snow Warning"
+  },
+  "solarpower": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Solar Power"
+  },
+  "solidrock": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Solid Rock"
+  },
+  "soulheart": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Soul-Heart"
+  },
+  "soundproof": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Soundproof"
+  },
+  "specialorder": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Special Order"
+  },
+  "speedboost": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Speed Boost"
+  },
+  "spicyspray": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Spicy Spray"
+  },
+  "stakeout": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Stakeout"
+  },
+  "stall": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Stall"
+  },
+  "stalwart": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Stalwart"
+  },
+  "stamina": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Stamina"
+  },
+  "stancechange": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Stance Change"
+  },
+  "static": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Static"
+  },
+  "steadfast": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Steadfast"
+  },
+  "steamengine": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Steam Engine"
+  },
+  "steelworker": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Steelworker"
+  },
+  "steelyspirit": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Steely Spirit"
+  },
+  "stench": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Stench"
+  },
+  "stickyhold": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Sticky Hold"
+  },
+  "stormdrain": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Storm Drain"
+  },
+  "strongjaw": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Strong Jaw"
+  },
+  "sturdy": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Sturdy"
+  },
+  "suctioncups": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Suction Cups"
+  },
+  "superluck": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Super Luck"
+  },
+  "supersweetsyrup": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Supersweet Syrup"
+  },
+  "supremeoverlord": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Supreme Overlord"
+  },
+  "surgesurfer": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Surge Surfer"
+  },
+  "swarm": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Swarm"
+  },
+  "sweetveil": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Sweet Veil"
+  },
+  "swiftswim": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Swift Swim"
+  },
+  "swordofruin": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Sword of Ruin"
+  },
+  "symbiosis": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Symbiosis"
+  },
+  "synchronize": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Synchronize"
+  },
+  "tabletsofruin": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Tablets of Ruin"
+  },
+  "tangledfeet": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Tangled Feet"
+  },
+  "tanglinghair": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Tangling Hair"
+  },
+  "technician": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Technician"
+  },
+  "telepathy": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Telepathy"
+  },
+  "teraformzero": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Teraform Zero"
+  },
+  "terashell": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Tera Shell"
+  },
+  "terashift": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Tera Shift"
+  },
+  "teravolt": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Teravolt"
+  },
+  "thermalexchange": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Thermal Exchange"
+  },
+  "thickfat": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Thick Fat"
+  },
+  "tintedlens": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Tinted Lens"
+  },
+  "torrent": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Torrent"
+  },
+  "toughclaws": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Tough Claws"
+  },
+  "toxicboost": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Toxic Boost"
+  },
+  "toxicchain": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Toxic Chain"
+  },
+  "toxicdebris": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Toxic Debris"
+  },
+  "trace": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Trace"
+  },
+  "transistor": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Transistor"
+  },
+  "triage": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Triage"
+  },
+  "truant": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Truant"
+  },
+  "turboblaze": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Turboblaze"
+  },
+  "unaware": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Unaware"
+  },
+  "unburden": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Unburden"
+  },
+  "unnerve": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Unnerve"
+  },
+  "unseenfist": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Unseen Fist"
+  },
+  "vesselofruin": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Vessel of Ruin"
+  },
+  "victorystar": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Victory Star"
+  },
+  "vitalspirit": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Vital Spirit"
+  },
+  "voltabsorb": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Volt Absorb"
+  },
+  "wanderingspirit": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Wandering Spirit"
+  },
+  "waterabsorb": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Water Absorb"
+  },
+  "waterbubble": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Water Bubble"
+  },
+  "watercompaction": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Water Compaction"
+  },
+  "waterveil": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Water Veil"
+  },
+  "weakarmor": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Weak Armor"
+  },
+  "wellbakedbody": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Well-Baked Body"
+  },
+  "whitesmoke": {
+    "description": "",
+    "hook_categories": [],
+    "name": "White Smoke"
+  },
+  "wimpout": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Wimp Out"
+  },
+  "windpower": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Wind Power"
+  },
+  "windrider": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Wind Rider"
+  },
+  "wonderguard": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Wonder Guard"
+  },
+  "wonderskin": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Wonder Skin"
+  },
+  "zenmode": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Zen Mode"
+  },
+  "zerotohero": {
+    "description": "",
+    "hook_categories": [],
+    "name": "Zero to Hero"
+  }
+}
