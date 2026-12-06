@@ -40,7 +40,7 @@ func _on_wild_encounter_requested() -> void:
 	wild.level = 3
 	wild.moves = [EMBER, FLAME_CHARGE] if wild.species_data.primary_type == "Fire" else [TACKLE, WATER_PULSE]
 	wild.initialize()
-	battle_hud._battle_manager.start_battle(GameState.party, [wild])
+	battle_hud.begin_battle(GameState.party, [wild])
 
 
 func _on_dialogue_requested(text: String) -> void:

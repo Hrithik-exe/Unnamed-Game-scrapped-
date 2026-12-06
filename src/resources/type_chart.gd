@@ -2,7 +2,7 @@ extends Resource
 class_name TypeChart
 
 @export var types: Array[String] = []
-@export var matrix: Array[Array] = []
+@export var matrix: Array = []
 
 
 func get_effectiveness(attack_type: String, defense_type: String) -> float:

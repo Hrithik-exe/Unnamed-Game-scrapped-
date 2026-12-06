@@ -23,6 +23,10 @@ func _ready() -> void:
 	leave_button.pressed.connect(_on_leave_pressed)
 
 
+func begin_battle(player_team: Array[CreatureInstance], enemy_team: Array[CreatureInstance]) -> void:
+	_battle_manager.start_battle(player_team, enemy_team)
+
+
 func _on_battle_started(player_team: Array[CreatureInstance], enemy_team: Array[CreatureInstance]) -> void:
 	visible = true
 	_displayed_player_index = 0

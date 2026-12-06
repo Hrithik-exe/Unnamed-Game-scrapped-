@@ -21,7 +21,13 @@ func _ready() -> void:
 
 
 func start_battle(player_party: Array[CreatureInstance], opponents: Array[CreatureInstance]) -> void:
-	if player_party.is_empty() or opponents.is_empty() or player_party.size() > 6 or opponents.size() > 6:
+	if (
+		type_chart == null
+		or player_party.is_empty()
+		or opponents.is_empty()
+		or player_party.size() > 6
+		or opponents.size() > 6
+	):
 		return
 	player_team = player_party.duplicate()
 	enemy_team = opponents.duplicate()
