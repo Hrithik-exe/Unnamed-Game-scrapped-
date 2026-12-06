@@ -1,0 +1,14 @@
+; Engine configuration file.
+; Phase 0 project skeleton for Godot 4.x.
+
+config_version=5
+
+[application]
+
+config/name="Pokemon-Unnamed"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.0", "GL Compatibility")
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
